@@ -38,7 +38,7 @@ These repos are private, so there are no links. Here is what they are.
 | **Faraday app** | The app behind Faraday: free browser apps for cars, with a ride tracker, live GPS route and sign-in. TypeScript. |
 | **Goals AI** | An "intent operating system": models a person's goals and scores incoming information by how much it helps them. TypeScript. |
 | **Santander cash flow planner** | Interactive 90-day cash flow planner with a scenario sandbox and time travel. |
-| **Vision AI suite (FieldVision)** | Work: a web dashboard (Next.js), its Node.js API, and a background worker for meeting transcription, built as one product. **Deprecated:** it now lives on in an internal monorepo as the Vision AI frontend, backend and workers. A copy will return to GitHub. TypeScript. |
+| **Vision AI suite (FieldVision)** | Work: a web dashboard (Next.js), its Node.js API, and a background worker for meeting transcription, built as one product. **Deprecated:** it continues as a separate project, with its own frontend, backend and workers. A copy will return to GitHub. TypeScript. |
 | **FTTx prototype** | Work: frontend spec for a fiber-to-the-premises coverage prototype. |
 | **ask-work** | Private notes tracking my day-to-day work. |
 
