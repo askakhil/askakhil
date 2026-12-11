@@ -26,6 +26,23 @@
 | [**Tesla SoC Planner**](https://github.com/askakhil/tesla-soc-planner) | Week-by-week charge schedule planner with drag/drop editing, undo/redo and snapshots. |
 | [**msonic**](https://github.com/askakhil/msonic) | Audio filters to make iPhone voice recordings match a scene for dubbing. |
 
+## 🔒 Private projects
+
+These repos are private, so there are no links. Here is what they are.
+
+| Project | What it is |
+| --- | --- |
+| **Spar** | Phone-only motion gaming: ARKit body tracking drives a 3D fighter, mirrored to a TV. iOS, Swift/SwiftUI. |
+| **Whereabouts** | Scan a room with LiDAR, say where your stuff is, and later ask "where are my keys?" for spoken directions and an AR marker. iOS, Swift/SwiftUI. |
+| **Cadastra** | Turns survey plat images into clean vector drawings with a vision-language model, and measures whether fine-tuning helps. |
+| **Faraday app** | The app behind Faraday: free browser apps for cars, with a ride tracker, live GPS route and sign-in. TypeScript. |
+| **Goals AI** | An "intent operating system": models a person's goals and scores incoming information by how much it helps them. TypeScript. |
+| **Santander cash flow planner** | Interactive 90-day cash flow planner with a scenario sandbox and time travel. |
+| **Dashboard + backend** | Work: a multi-app dashboard web app and its Node.js API. TypeScript. |
+| **Dashboard meetings MQ** | Work: background service for meeting transcription in the dashboard. |
+| **FTTx prototype** | Work: frontend spec for a fiber-to-the-premises coverage prototype. |
+| **ask-work** | Private notes tracking my day-to-day work. |
+
 ## 🧰 Stack
 
 <p>
