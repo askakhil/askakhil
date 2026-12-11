@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:1f3b8a,100:3d7bfd&text=Akhil%20Sai%20Koppanatham&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Building%20apps%20for%20Mac%2C%20iPhone%20and%20the%20car%20browser&descSize=16&descAlignY=60&animation=fadeIn" alt="Akhil Sai Koppanatham" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:1f3b8a,100:3d7bfd&text=Akhil%20Sai%20Koppanatham&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Software%20engineer%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Full-stack%20%C2%B7%20Computer%20vision&descSize=16&descAlignY=60&animation=fadeIn" alt="Akhil Sai Koppanatham" width="100%">
 
 <a href="https://github.com/askakhil/askakhil">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=3D7BFD&center=true&vCenter=true&width=640&lines=Swift+%C2%B7+SwiftUI+%C2%B7+ARKit+%C2%B7+TypeScript;Mac+and+iOS+apps+that+do+one+thing+well;Free%2C+open-source+tools+for+the+car+browser" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=3D7BFD&center=true&vCenter=true&width=640&lines=I+build+software+end+to+end;AI+%2F+ML%2C+fine-tuning+and+computer+vision;Full-stack+web%2C+Mac+and+iOS+apps" alt="Typing intro">
 </a>
 
 <br><br>
@@ -23,7 +23,7 @@
 
 ## About
 
-I build focused software: Mac and iOS apps in Swift, and browser apps for the car. I also work on **Vision AI**, a field-operations web suite (see [Private projects](#private-projects)).
+I build software across the stack: AI / ML work including model fine-tuning and evaluation, computer vision, full-stack web apps and backends, and native Mac and iOS apps. At work I build **Vision AI**, a field-operations web suite (see [Private projects](#private-projects)).
 
 <br>
 
@@ -93,7 +93,7 @@ These repositories are private, so there are no links. Each section opens for de
 ## Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=swift,apple,xcode,ts,nodejs,nextjs,react,html,css,python,vercel,git,github&perline=13" alt="Stack">
+<img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,nextjs,react,swift,apple,xcode,html,css,azure,docker,vercel,git,github&perline=16" alt="Stack">
 </div>
 
 <br>
