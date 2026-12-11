@@ -1,71 +1,127 @@
-<h1 align="center">Hey, I'm Akhil 👋</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/askakhil/askakhil">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3D7BFD&center=true&vCenter=true&width=620&lines=I+build+Mac+and+iOS+apps+in+Swift;I+build+tools+for+the+car+browser;I+ship+small+useful+things+fast" alt="Typing intro">
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:1f3b8a,100:3d7bfd&text=Akhil%20Sai%20Koppanatham&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Building%20apps%20for%20Mac%2C%20iPhone%20and%20the%20car%20browser&descSize=16&descAlignY=60&animation=fadeIn" alt="Akhil Sai Koppanatham" width="100%">
 
-<p align="center">
-  <a href="https://akhilsaikoppanatham.com"><img src="https://img.shields.io/badge/website-akhilsaikoppanatham.com-3d7bfd?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Philadelphia%2C%20PA-6e7781?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
-</p>
+<a href="https://github.com/askakhil/askakhil">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=3D7BFD&center=true&vCenter=true&width=640&lines=Swift+%C2%B7+SwiftUI+%C2%B7+ARKit+%C2%B7+TypeScript;Mac+and+iOS+apps+that+do+one+thing+well;Free%2C+open-source+tools+for+the+car+browser" alt="Typing intro">
+</a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=askakhil&style=flat-square&color=3d7bfd&label=profile+views" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/askakhil?style=flat-square&color=8250df" alt="Followers">
-</p>
+<br><br>
 
-## 🛠 What I'm working on
+<a href="https://akhilsaikoppanatham.com"><img src="https://img.shields.io/badge/Website-3d7bfd?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
+<a href="https://github.com/askakhil?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+<a href="https://github.com/askakhil/OpenShelf"><img src="https://img.shields.io/badge/OpenShelf-8250df?style=for-the-badge&logo=apple&logoColor=white" alt="OpenShelf"></a>
+<img src="https://img.shields.io/badge/Philadelphia%2C%20PA-6e7781?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Philadelphia, PA">
 
-| Project | What it is |
-| --- | --- |
-| [**OpenShelf**](https://github.com/askakhil/OpenShelf) | macOS menu-bar app: drag a file, tap a key, drop it on a wheel to convert, edit or share it. My fork adds a Finder right-click **New ▸ file** menu. |
-| [**Faraday**](https://github.com/askakhil/faraday-website) | Free, open-source browser apps for your car's browser. |
-| [**Tesla Signal**](https://github.com/askakhil/tesla-signal-app) | Learns traffic-signal cycles from GPS drives and predicts the countdown to green. |
-| [**Tesla SoC Planner**](https://github.com/askakhil/tesla-soc-planner) | Week-by-week charge schedule planner with drag/drop editing, undo/redo and snapshots. |
-| [**msonic**](https://github.com/askakhil/msonic) | Audio filters to make iPhone voice recordings match a scene for dubbing. |
+<br><br>
 
-## 🔒 Private projects
+<sub><a href="#featured-work">Featured</a> &nbsp;·&nbsp; <a href="#private-projects">Private projects</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#activity">Activity</a></sub>
 
-These repos are private, so there are no links. Here is what they are.
+</div>
 
-| Project | What it is |
-| --- | --- |
-| **Spar** | Phone-only motion gaming: ARKit body tracking drives a 3D fighter, mirrored to a TV. iOS, Swift/SwiftUI. |
-| **Whereabouts** | Scan a room with LiDAR, say where your stuff is, and later ask "where are my keys?" for spoken directions and an AR marker. iOS, Swift/SwiftUI. |
-| **Cadastra** | Turns survey plat images into clean vector drawings with a vision-language model, and measures whether fine-tuning helps. |
-| **Faraday app** | The app behind Faraday: free browser apps for cars, with a ride tracker, live GPS route and sign-in. TypeScript. |
-| **Goals AI** | An "intent operating system": models a person's goals and scores incoming information by how much it helps them. TypeScript. |
-| **Santander cash flow planner** | Interactive 90-day cash flow planner with a scenario sandbox and time travel. |
-| **Vision AI suite (FieldVision)** | Work: a web dashboard (Next.js), its Node.js API, and a background worker for meeting transcription, built as one product. **Deprecated:** it continues as a separate project, with its own frontend, backend and workers. A copy will return to GitHub. TypeScript. |
-| **FTTx prototype** | Work: frontend spec for a fiber-to-the-premises coverage prototype. |
-| **ask-work** | Private notes tracking my day-to-day work. |
+<br>
 
-## 🧰 Stack
+## About
 
-<p>
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode">
-</p>
+I build focused software: Mac and iOS apps in Swift, and browser apps for the car. I also work on **Vision AI**, a field-operations web suite (see [Private projects](#private-projects)).
 
-## 📊 GitHub stats
+<br>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=askakhil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askakhil&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
+## Featured work
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=askakhil&theme=tokyonight&hide_border=true" alt="Streak">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=askakhil&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies">
-</p>
+<a href="https://github.com/askakhil/OpenShelf"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=OpenShelf&theme=github_dark&hide_border=true" alt="OpenShelf"></a>
+<a href="https://github.com/askakhil/faraday-website"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=faraday-website&theme=github_dark&hide_border=true" alt="Faraday"></a>
+<br>
+<a href="https://github.com/askakhil/tesla-signal-app"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=tesla-signal-app&theme=github_dark&hide_border=true" alt="Tesla Signal"></a>
+<a href="https://github.com/askakhil/tesla-soc-planner"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=tesla-soc-planner&theme=github_dark&hide_border=true" alt="Tesla SoC Planner"></a>
+<br>
+<a href="https://github.com/askakhil/msonic"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=msonic&theme=github_dark&hide_border=true" alt="msonic"></a>
 
-<p align="center"><sub>Stats are drawn live by third-party services and may be slow or down at times.</sub></p>
+</div>
+
+<details>
+<summary><b>More about these projects</b></summary>
+<br>
+
+| Project | What it does | Try it |
+| --- | --- | --- |
+| **OpenShelf** | macOS menu-bar app: drag a file, tap a key, drop it on a wheel to convert, edit or share it. My fork adds a Finder right-click **New ▸ file** menu. | [Repo](https://github.com/askakhil/OpenShelf) |
+| **Faraday** | Free, open-source browser apps for your car's browser. | [Live](https://faraday-website-blush.vercel.app) |
+| **Tesla Signal** | Learns traffic-signal cycles from GPS drives and predicts the countdown to green. | [Live](https://tesla-signal-app.vercel.app) |
+| **Tesla SoC Planner** | Week-by-week charge planner with drag/drop editing, undo/redo and snapshots. | [Live](https://tesla-soc-planner.vercel.app) |
+| **msonic** | Audio filters that make iPhone voice recordings match a scene for dubbing. | [Repo](https://github.com/askakhil/msonic) |
+
+</details>
+
+<br>
+
+## Private projects
+
+These repositories are private, so there are no links. Each section opens for details.
+
+<details>
+<summary><b>Personal</b> &nbsp;·&nbsp; Spar, Whereabouts, Cadastra, Faraday app, Goals AI, Cash flow planner</summary>
+<br>
+
+| Project | What it is | Tech |
+| --- | --- | --- |
+| **Spar** | Phone-only motion gaming: ARKit body tracking drives a 3D fighter, mirrored to a TV. | Swift, SwiftUI, ARKit |
+| **Whereabouts** | Scan a room with LiDAR, say where your stuff is, later ask "where are my keys?" for spoken directions and an AR marker. | Swift, SwiftUI, RoomPlan |
+| **Cadastra** | Turns survey plat images into clean vector drawings with a vision-language model, and measures whether fine-tuning helps. | Python, VLM evaluation |
+| **Faraday app** | The app behind Faraday: ride tracker, live GPS route and sign-in. | TypeScript |
+| **Goals AI** | An "intent operating system" that models a person's goals and scores incoming information by how much it helps them. | TypeScript, AI |
+| **Cash flow planner** | Interactive 90-day cash flow planner with a scenario sandbox and time travel. | HTML, JavaScript |
+
+</details>
+
+<details>
+<summary><b>Work</b> &nbsp;·&nbsp; Vision AI suite (FieldVision), FTTx prototype, ask-work</summary>
+<br>
+
+| Project | What it is | Tech |
+| --- | --- | --- |
+| **Vision AI suite (FieldVision)** | A web dashboard, its Node.js API, and a background worker for meeting transcription, built as one product. **Deprecated:** it continues as a separate project, with its own frontend, backend and workers. A copy will return to GitHub. | Next.js, Node.js, TypeScript |
+| **FTTx prototype** | Frontend spec for a fiber-to-the-premises coverage prototype. | TypeScript |
+| **ask-work** | Private notes tracking my day-to-day work. | Notes |
+
+</details>
+
+<br>
+
+## Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=swift,apple,xcode,ts,nodejs,nextjs,react,html,css,python,vercel,git,github&perline=13" alt="Stack">
+</div>
+
+<br>
+
+## Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=askakhil&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askakhil&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=askakhil&theme=github-dark-blue&hide_border=true" alt="Streak">
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=askakhil&theme=github-compact&hide_border=true&area=true&color=3d7bfd&line=3d7bfd&point=ffffff" alt="Contribution graph" width="100%">
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/askakhil/askakhil/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/askakhil/askakhil/output/github-snake.svg" width="100%">
+</picture>
+
+<sub>Stats are drawn live by third-party services and can be slow or down at times.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:3d7bfd,100:0d1117&section=footer" alt="" width="100%">
+
+</div>
