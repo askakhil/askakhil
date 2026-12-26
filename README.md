@@ -8,7 +8,7 @@
 
 <br><br>
 
-<a href="https://akhilsaikoppanatham.com"><img src="https://img.shields.io/badge/Website-3d7bfd?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
+<a href="https://askakhil.github.io"><img src="https://img.shields.io/badge/Portfolio-3d7bfd?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/askakhil?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 <a href="https://github.com/askakhil/OpenShelf"><img src="https://img.shields.io/badge/OpenShelf-8250df?style=for-the-badge&logo=apple&logoColor=white" alt="OpenShelf"></a>
 <img src="https://img.shields.io/badge/Philadelphia%2C%20PA-6e7781?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Philadelphia, PA">
@@ -29,31 +29,17 @@ I build software across the stack: AI / ML work including model fine-tuning and 
 
 ## Featured work
 
-<div align="center">
-
-<a href="https://github.com/askakhil/OpenShelf"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=OpenShelf&theme=github_dark&hide_border=true" alt="OpenShelf"></a>
-<a href="https://github.com/askakhil/faraday-website"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=faraday-website&theme=github_dark&hide_border=true" alt="Faraday"></a>
-<br>
-<a href="https://github.com/askakhil/tesla-signal-app"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=tesla-signal-app&theme=github_dark&hide_border=true" alt="Tesla Signal"></a>
-<a href="https://github.com/askakhil/tesla-soc-planner"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=tesla-soc-planner&theme=github_dark&hide_border=true" alt="Tesla SoC Planner"></a>
-<br>
-<a href="https://github.com/askakhil/msonic"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=askakhil&repo=msonic&theme=github_dark&hide_border=true" alt="msonic"></a>
-
-</div>
-
-<details>
-<summary><b>More about these projects</b></summary>
-<br>
+Pictures of most of these, and the thinking behind them, are on [my portfolio](https://askakhil.github.io).
 
 | Project | What it does | Try it |
 | --- | --- | --- |
+| **Slingshot Squad** | Two original 3D games for Mac and iPhone: climb four lighthouses to a final boss, or knock down six towers with a slingshot. Made entirely by code, and scripted players finish every level as a test. | [Repo](https://github.com/askakhil/slingshot-squad) |
+| **Wallwake** | Keeps a plugged-in Mac awake and shows which apps are holding it awake, beside the Dock. | [Repo](https://github.com/askakhil/wallwake) |
 | **OpenShelf** | macOS menu-bar app: drag a file, tap a key, drop it on a wheel to convert, edit or share it. My fork adds a Finder right-click **New ▸ file** menu. | [Repo](https://github.com/askakhil/OpenShelf) |
-| **Faraday** | Free, open-source browser apps for your car's browser. | [Live](https://faraday-website-blush.vercel.app) |
+| **Faraday** | Free, open-source browser apps for your car's browser. | [Repo](https://github.com/askakhil/faraday-website) |
 | **Tesla Signal** | Learns traffic-signal cycles from GPS drives and predicts the countdown to green. | [Live](https://tesla-signal-app.vercel.app) |
-| **Tesla SoC Planner** | Week-by-week charge planner with drag/drop editing, undo/redo and snapshots. | [Live](https://tesla-soc-planner.vercel.app) |
+| **Tesla SoC Planner** | Week-by-week charge planner with drag/drop editing, undo/redo and snapshots. | [Repo](https://github.com/askakhil/tesla-soc-planner) |
 | **msonic** | Audio filters that make iPhone voice recordings match a scene for dubbing. | [Repo](https://github.com/askakhil/msonic) |
-
-</details>
 
 <br>
 
@@ -62,12 +48,14 @@ I build software across the stack: AI / ML work including model fine-tuning and 
 These repositories are private, so there are no links. Each section opens for details.
 
 <details>
-<summary><b>Personal</b> &nbsp;·&nbsp; Spar, Whereabouts, Cadastra, Faraday app, Goals AI, Cash flow planner</summary>
+<summary><b>Personal</b> &nbsp;·&nbsp; Better XR, Rooms, Spar, Whereabouts, Cadastra, Faraday app, Goals AI, Cash flow planner</summary>
 <br>
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| **Spar** | Phone-only motion gaming: ARKit body tracking drives a 3D fighter, mirrored to a TV. | Swift, SwiftUI, ARKit |
+| **Better XR** | Mac screens that stay put in display glasses, with an iPhone as trackpad and air mouse. Now also fourteen small 3D games, built but not yet played in the glasses. | Swift, SceneKit, head tracking |
+| **Rooms** | A car screen anyone can join: scan its code to add songs, photos and messages from a phone, with no app or login. | JavaScript, Cloudflare Workers |
+| **Spar** | Phone-only motion gaming: ARKit body tracking, mirrored to a TV. The tracking works; the fighting game comes next. | Swift, SwiftUI, ARKit |
 | **Whereabouts** | Scan a room with LiDAR, say where your stuff is, later ask "where are my keys?" for spoken directions and an AR marker. | Swift, SwiftUI, RoomPlan |
 | **Cadastra** | Turns survey plat images into clean vector drawings with a vision-language model, and measures whether fine-tuning helps. | Python, VLM evaluation |
 | **Faraday app** | The app behind Faraday: ride tracker, live GPS route and sign-in. | TypeScript |
@@ -102,16 +90,7 @@ These repositories are private, so there are no links. Each section opens for de
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=askakhil&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askakhil&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
-
-<br>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=askakhil&theme=github-dark-blue&hide_border=true" alt="Streak">
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=askakhil&theme=github-compact&hide_border=true&area=true&color=3d7bfd&line=3d7bfd&point=ffffff" alt="Contribution graph" width="100%">
 
 <br><br>
 

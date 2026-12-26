@@ -1,6 +1,6 @@
 # Agent context: profile README
 
-Shared context for AI coding agents. Last checked against the repo: 2026-12-22 (`32b35a2`).
+Shared context for AI coding agents. Last checked against the repo: 2026-12-26.
 
 ## What it is
 
@@ -28,5 +28,6 @@ The special `askakhil/askakhil` repo. GitHub shows its `README.md` on the public
 
 ## Next steps
 
-- Consider adding Wallwake (`askakhil/wallwake`, public) to Featured work; it is not listed yet.
+- The Faraday and Tesla SoC Planner sites on Vercel return 404 (2026-12-26), so their rows link to the repos. Switch back when they are deployed again.
+- The project cards, stats and activity graph were removed on 2026-12-26 because their services returned errors. The streak and snake pictures still work.
 - Update project rows when a repo changes status or becomes public.
